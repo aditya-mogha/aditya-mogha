@@ -2,8 +2,6 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=timeGradient&height=150&section=header&text=AI%20Engineer&fontSize=36&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=%20%20BTech%20CSE%20Final&descSize=18&descAlignY=60" alt="AI Engineer · Final-year B.Tech CSE student" width="100%"/>
 </div>
 
-# Aditya Mogha
-
 I’m an **AI engineer based in New Delhi**. I build search systems, voice interfaces in Hindi and English, and the Python APIs behind them. I also maintain my own Arch Linux desktop setup. If I have to configure something twice, I usually end up writing a script for it.
 
 **Open to AI engineering internships worldwide from January 2027.**
