@@ -6,7 +6,8 @@
 
 I’m an **AI engineer based in New Delhi**. I build search systems, voice interfaces in Hindi and English, and the Python APIs behind them. I also maintain my own Arch Linux desktop setup. If I have to configure something twice, I usually end up writing a script for it.
 
-**Open to AI engineering internships worldwide from January 2027.** I’m in my final year of a B.Tech in Computer Science and Engineering and expect to graduate in June 2027.
+**Open to AI engineering internships worldwide from January 2027.**
+I’m in my final year of a B.Tech in Computer Science and Engineering and expect to graduate in June 2027.
 
 ---
 <p align = "center">
