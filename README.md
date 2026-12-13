@@ -13,9 +13,9 @@ I’m in my final year of a B.Tech in Computer Science and Engineering and expec
 <p align = "center">
 
 [<img src="https://img.shields.io/badge/linkedin-%2312100E.svg?&style=for-the-badge&logo=linkedin&logoColor=white&color=black" />](https://www.linkedin.com/in/adityamogha)
-[<img src ="https://img.shields.io/badge/portfolio-%23.svg?&style=for-the-badge&logo=www&logoColor=white%22&color=black">](https://adityamogha.dev)
 [<img src="https://img.shields.io/badge/x-%2312100E.svg?&style=for-the-badge&logo=x&logoColor=white&color=black" />](https://x.com/adityamoghaa)
 [<img src="https://img.shields.io/badge/kaggle-%2312100E.svg?&style=for-the-badge&logo=kaggle&logoColor=white&color=black" />](https://www.kaggle.com/adityamoghaa)
+[<img src ="https://img.shields.io/badge/portfolio-%23.svg?&style=for-the-badge&logo=www&logoColor=white%22&color=black">](https://adityamogha.dev)
 
 </p>
 
